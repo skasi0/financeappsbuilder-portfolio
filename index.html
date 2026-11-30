@@ -148,30 +148,10 @@
       border-radius: 6px;
     }
     .grid {
-      <h2 class="section-title">Leadership &amp; Stakeholder Endorsements</h2>
-    <div class="grid">
-      <div class="quote-card">
-        <div>
-          <div class="quote-mark">&ldquo;</div>
-          <p>&ldquo;His NetSuite skillset is unparalleled&mdash;he&rsquo;s the rare techno-functional talent, seamlessly bridging the gap between declarative and programmatic tasks in a dynamic, often hectic work environment.&rdquo;</p>
-        </div>
-        <div class="quote-author">&mdash; Previous Financial Systems Lead</div>
-      </div>
-      <div class="quote-card">
-        <div>
-          <div class="quote-mark">&ldquo;</div>
-          <p>&ldquo;An excellent, business-savvy technical system architect in challenging pre- and post-IPO situations. He produces both high-level and detail-level solutions that are actionable, and stays steady during intense business cycles.&rdquo;</p>
-        </div>
-        <div class="quote-author">&mdash; Finance Systems &amp; FinTools Partner</div>
-      </div>
-      <div class="quote-card">
-        <div>
-          <div class="quote-mark">&ldquo;</div>
-          <p>&ldquo;A fantastic collaborator to both technical and non-technical teams, always willing to jump in and unblock. Great at finding the best way to build or improve systems in a way that exceeds requirements.&rdquo;</p>
-        </div>
-        <div class="quote-author">&mdash; Head of Accounts Payable</div>
-      </div>
-    </div>
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+      margin-bottom: 32px;
     }
     .pillar { margin-bottom: 0; }
     .pillar h3 { font-size: 1rem; margin-bottom: 8px; color: var(--accent); }
@@ -269,17 +249,18 @@
         <span class="status-pill">Live on GCP Cloud Run</span>
       </div>
       <p>
-        Standalone cloud-native financial sub-ledger built on GCP Cloud Run (Node.js/Express, keyless IAM) and BigQuery audit tables. Isolates high-volume candidate reimbursement intake outside the core ERP using an event-driven LLM receipt-parsing pipeline (JPEG/PNG), Human-in-the-Loop (RecOps) policy exception gates, 4-role Segregation of Duties (Candidate, RecOps, Accountant, InfoSec CIRT with IP tracking), and balanced double-entry GL rollups (500200/500300 debits against 500500 AP clearing offsets) for NetSuite CSV import.
+        Standalone cloud-native financial sub-ledger built on GCP Cloud Run (Node.js/Express, keyless IAM) and BigQuery audit tables. Isolates high-volume candidate reimbursement intake outside the core ERP using an event-driven Vertex AI Gemini receipt-parsing pipeline (JPEG/PNG), Human-in-the-Loop (RecOps) policy exception gates, SOX 404 Segregation of Duties (Candidate, RecOps, Accountant, plus InfoSec telemetry), and balanced double-entry GL rollups (500100/500200/500300 debits against 500500 AP clearing offsets) for NetSuite CSV import.
       </p>
       <div class="demo-creds">
         Interactive Sandbox Login: <code>admin</code> / <code>password123</code> &mdash; Switch active roles in the top-right selector to test SOX Segregation of Duties.
       </div>
       <div class="tags">
         <span class="tag">GCP Cloud Run (Keyless IAM)</span>
+        <span class="tag">Vertex AI Gemini Vision</span>
         <span class="tag">BigQuery Audit Tables</span>
         <span class="tag">Node.js / Express</span>
         <span class="tag">HITL Receipt Pipeline</span>
-        <span class="tag">4-Role SOX 404 SoD</span>
+        <span class="tag">SOX 404 SoD</span>
         <span class="tag">Double-Entry NetSuite GL Rollup</span>
       </div>
       <a class="btn btn-primary" href="https://subledger.financeappsbuilder.com" target="_blank" rel="noopener">
@@ -316,15 +297,24 @@
     <h2 class="section-title">Leadership &amp; Stakeholder Endorsements</h2>
     <div class="grid">
       <div class="quote-card">
-        <p>“Senthil is a dream team member for anyone who manages a Financial Systems team. His NetSuite skillset is unparalleled—he’s the rare techno-functional talent, seamlessly bridging the gap between declarative and programmatic tasks... He succeeded with minimal guidance in a dynamic, often hectic work environment.”</p>
+        <div>
+          <div class="quote-mark">&ldquo;</div>
+          <p>&ldquo;Senthil is a dream team member for anyone who manages a Financial Systems team. His NetSuite skillset is unparalleled—he’s the rare techno-functional talent, seamlessly bridging the gap between declarative and programmatic tasks... He succeeded with minimal guidance in a dynamic, often hectic work environment.&rdquo;</p>
+        </div>
         <div class="quote-author">&mdash; Previous Financial Systems Lead (LinkedIn Recommendation)</div>
       </div>
       <div class="quote-card">
-        <p>“Senthil Kasi is an excellent, business-savvy, technical system architect. I worked closely with him on a Financial Tooling (FinTools) team in challenging pre and post IPO situations... He can produce both high level and detail level solutions that are useful and actionable, and remains positive and steady during intense and stressful business cycles.”</p>
+        <div>
+          <div class="quote-mark">&ldquo;</div>
+          <p>&ldquo;Senthil Kasi is an excellent, business-savvy, technical system architect. I worked closely with him on a Financial Tooling (FinTools) team in challenging pre and post IPO situations... He can produce both high level and detail level solutions that are useful and actionable, and remains positive and steady during intense and stressful business cycles.&rdquo;</p>
+        </div>
         <div class="quote-author">&mdash; Finance Systems &amp; FinTools Partner (LinkedIn Recommendation)</div>
       </div>
       <div class="quote-card">
-        <p>“Senthil is a fantastic collaborator to both technical and non-technical people, and is always willing to jump in and help unblock. On a technical level, Senthil is great at finding the best way to build or improve something and in a way that meets/exceeds the requirements of his teammates. 10/10 would love to work with Senthil again :)”</p>
+        <div>
+          <div class="quote-mark">&ldquo;</div>
+          <p>&ldquo;Senthil is a fantastic collaborator to both technical and non-technical people, and is always willing to jump in and help unblock. On a technical level, Senthil is great at finding the best way to build or improve something and in a way that meets/exceeds the requirements of his teammates. 10/10 would love to work with Senthil again :)&rdquo;</p>
+        </div>
         <div class="quote-author">&mdash; Head of Accounts Payable (LinkedIn Recommendation)</div>
       </div>
     </div>
